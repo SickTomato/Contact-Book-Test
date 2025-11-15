@@ -17,6 +17,7 @@ int main()
         printMenu();
         cout << "Enter action: ";
         cin >> action;
+
         if (action == 1)
         {
             addContact(contacts);

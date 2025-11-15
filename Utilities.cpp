@@ -50,10 +50,8 @@ void loadFromFile(vector<Contact> &contacts)
 
 void printMenu()
 {
-    cout << "1. Add contact" << endl;
-    cout << "2. View contacts" << endl;
-    cout << "3. Delete contact" << endl;
-    cout << "4. Exit" << endl;
+    cout << "1. Add contact" << '\t' << "2. View contacts" <<  endl;
+    cout << "3. Delete contact" << '\t'  << "4. Exit" << '\n' << endl;
 }
 
 void addContact(vector<Contact> &contacts)
@@ -110,7 +108,7 @@ void viewContacts(const vector<Contact> &contacts)
 {
     if (contacts.empty())
     {
-        cout << "Contact book is empty" << '\n' << endl;
+        cout << "Contact book are empty" << '\n' << endl;
         return;
     }
     cout << "--- Your contact list ---" << endl;
